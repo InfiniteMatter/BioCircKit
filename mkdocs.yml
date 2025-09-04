@@ -1,0 +1,46 @@
+site_name: BioCircKit
+site_description: "A toolkit for circRNA analysis (CAT, ACT, circORFfinder, circVIS)"
+site_url: https://InfiniteMatter.github.io/BioCircKit/
+repo_url: https://github.com/InfiniteMatter/BioCircKit
+repo_name: InfiniteMatter/BioCircKit
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - content.code.copy
+    - navigation.instant
+  palette:
+    - scheme: default
+
+nav:
+  - Home: index.md
+  - Guides:
+      - Installation: guides/install.md
+      - Quickstart: guides/quickstart.md
+      - Reproducibility: guides/repro.md
+      - Datasets & Inputs: guides/datasets.md
+  - Tools:
+      - CAT (Annotate): tools/cat.md
+      - ACT (Common Targets): tools/act.md
+      - circORFfinder: tools/circORFfinder.md
+      - circVIS: tools/circVIS.md
+  - Reference:
+      - Data model: reference/data-model.md
+      - R API: reference/api-r.md
+      - CLI / Script usage: reference/cli.md
+  - Project:
+      - Roadmap: project/roadmap.md
+      - Changelog: project/changelog.md
+      - Contributing: project/contributing.md
+      - Citation: project/citation.md
+      - FAQ: project/faq.md
+
+markdown_extensions:
+  - admonition
+  - codehilite
+  - toc:
+      permalink: true
+  - footnotes
+  - tables
+  - def_list
