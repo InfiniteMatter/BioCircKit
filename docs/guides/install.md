@@ -13,6 +13,6 @@ BiocManager::install(c("GenomicRanges","rtracklayer","Biostrings","Rsamtools"))
 ## Package mode (recommended later)
 - Install `devtools` and then:
 ```r
-devtools::install_github("InfiniteMatter/BioCircKit")
+devtools::install_github("<your-username>/BioCircKit")
 ```
 (Once the package repo is ready)

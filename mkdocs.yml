@@ -1,8 +1,8 @@
 site_name: BioCircKit
 site_description: "A toolkit for circRNA analysis (CAT, ACT, circORFfinder, circVIS)"
-site_url: https://InfiniteMatter.github.io/BioCircKit/
-repo_url: https://github.com/InfiniteMatter/BioCircKit
-repo_name: InfiniteMatter/BioCircKit
+site_url: https://<your-username>.github.io/BioCircKit/
+repo_url: https://github.com/<your-username>/BioCircKit
+repo_name: <your-username>/BioCircKit
 
 theme:
   name: material
